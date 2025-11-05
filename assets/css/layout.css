@@ -1,0 +1,590 @@
+@import url("./reset.css");
+@import url("./common.css");
+
+#wrap {
+    margin: 0 auto;
+}
+
+#header {
+    width: 1280px;
+    height: 215px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+#header .group-util {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4px;
+}
+
+#header .util-area {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+#header .util-area a {
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+#header .util-area a:hover {
+    background: #f5f7f8;
+}
+
+#header .util-area a::before {
+    width: 32px;
+    height: 32px;
+}
+
+/* sprite img 01 */
+#header .util-area .btn-menu::before {
+    background-position: -311px -151px;
+}
+
+#header .util-area .link-pay::before {
+    background-position: 0px -318px;
+}
+
+#header .util-area .btn-talk::before {
+    background-position: -132px -318px;
+}
+
+#header .util-area .btn-alarm::before {
+    background-position: -311px -217px;
+}
+
+#header .util-area .link-shop::before {
+    background-position: -66px -318px;
+}
+
+#header .group-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 706px;
+    border: 1px solid #03c75a;
+    border-radius: 33px;
+    background-color: #fff;
+}
+
+#header .group-logo:hover {
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .12);
+}
+
+#header .group-logo .link-logo {
+    position: relative;
+    display: block;
+    padding: 17px 16px 17px 27px;
+}
+
+#header .group-logo svg {
+    width: 24px;
+    height: 24px;
+}
+
+#header .search-area {
+    flex: 1;
+}
+
+
+
+#header .search-inner {
+    display: flex;
+    align-items: center;
+    height: 58px;
+    color: #000;
+    position: relative;
+    background-color: transparent;
+    font-size: 2rem;
+    line-height: 24px;
+    border: 0;
+}
+
+#header .input-text {
+    flex: 1;
+    padding: 17px 0;
+    outline: 0;
+    border: 0;
+    font-weight: bold;
+}
+
+#header .btn-submit {
+    padding: 17px 27px 16px 10px;
+    cursor: pointer;
+}
+
+.input-text::placeholder {
+    color: transparent;
+}
+
+/* 포커스되면 색상 보여주기 */
+.input-text:focus::placeholder {
+    color: #e4e4e4;
+    font-weight: normal;
+}
+
+#header .btn-keyboard {
+    position: relative;
+    padding: 22px 3px;
+}
+
+#header .btn-auto {
+    padding: 26px 6px;
+}
+
+#header .btn-keyboard::before {
+    width: 24px;
+    height: 14px;
+    background-position: -248px -279px;
+}
+
+#header .btn-auto::before {
+    background-position: -344px -45px;
+    width: 10px;
+    height: 6px;
+}
+
+#header .group-nav {
+    width: 676px;
+    margin-top: 10px;
+}
+
+/* #header .group-nav */
+
+#header .nav-list {
+    display: flex;
+}
+
+#header .nav-item+.nav-item {
+    margin-left: -3px;
+}
+
+#header .link-nav {
+    position: relative;
+    width: 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+#header .link-nav .icon {
+    width: 44px;
+    height: 44px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#header .link-nav .icon::before {
+    position: absolute;
+    top: -1px;
+    left: -3px;
+    background-position: -153px -142px;
+    width: 50px;
+    height: 50px;
+}
+
+#header .link-nav .icon:hover::before {
+    background-position: -102px -142px;
+}
+
+
+#header .link-nav .icon::after {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+}
+
+#header .link-nav .icon.mail::after {
+    background-position: -205px -219px;
+}
+
+#header .link-nav .icon.cafe::after {
+    background-position: -41px -219px;
+}
+
+#header .link-nav .icon.blog::after {
+    background-position: 0px -219px;
+}
+
+#header .link-nav .icon.store::after {
+    background-position: -41px -260px;
+}
+
+#header .link-nav .icon.news::after {
+    background-position: -270px -205px;
+}
+
+#header .link-nav .icon.stock::after {
+    background-position: -123px -260px;
+}
+
+#header .link-nav .icon.house::after {
+    background-position: 0px -260px;
+}
+
+#header .link-nav .icon.map::after {
+    background-position: -270px 0px;
+}
+
+#header .link-nav .icon.webtoon::after {
+    background-position: -164px -260px;
+}
+
+#header .link-nav .icon.more::after {
+    background-position: -270px -123px;
+}
+
+#header .link-nav .txt {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 1.3rem;
+    line-height: 20px;
+    text-align: center;
+}
+
+#header .link-nav .icon img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    width: 40px;
+}
+
+#header .link-nav .icon:has(img)::after {
+    content: none;
+}
+
+/* group-event */
+#header .group-event {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: -10;
+    overflow: hidden;
+    height: 215px;
+}
+
+#header .group-event .link-logo {
+    position: absolute;
+    transform: scale(0.5);
+    transform-origin: left top;
+    top: 0px;
+    left: 0px;
+}
+
+/* #footer  푸터 */
+
+#footer {
+    border-top: 1px solid #ebebeb;
+    background-color: #f5f6f7;
+}
+
+#footer .link-banner:hover strong.title {
+    text-decoration: underline;
+}
+
+#footer .footer-content {
+    width: 1280px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding-bottom: 78px;
+    font-size: 1.3rem;
+}
+
+#footer .banner-area {
+    width: 100%;
+    border-bottom: 1px solid var(--color_border_in_divider);
+    overflow: hidden;
+    padding: 30px 0;
+}
+
+#footer .banner-list {
+    display: flex;
+}
+
+#footer .banner-item {
+    flex: 1;
+}
+
+#footer .link-banner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+#footer .banner-area .thumb-wrap {
+    position: relative;
+    width: 160px;
+    height: 100px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#footer .thumb-wrap img {
+    transition: transform 0.2s cubic-bezier(0.165, 0.84, 0.44, 1);
+    object-fit: cover;
+}
+
+#footer .thumb-wrap img:hover {
+    transform: scale(1.05);
+}
+
+#footer .ad-icon {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    width: 25px;
+    height: 16px;
+    background-color: transparent;
+}
+
+#footer .banner-area .sponsor {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    max-width: 141px;
+    padding: 0 6px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: -0.25px;
+    color: #fff;
+    background-color: #a0adb2;
+    font-weight: 700;
+}
+
+#footer .banner-area .title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.143;
+    letter-spacing: -0.7px;
+    color: #222122;
+    font-weight: 700;
+}
+
+#footer .banner-area .desc {
+    margin-top: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -0.25px;
+    color: #545454;
+}
+
+#footer .notice-area {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ebebeb;
+    overflow: hidden;
+    padding: 21px 0;
+    line-height: 17px;
+    font-weight: 700;
+}
+
+#footer .notice-area .link-more {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#footer .notice-area .link-more::after {
+    content: "";
+    background-position: -457px -275px;
+    width: 8px;
+    height: 12px;
+}
+
+#footer .directory-area {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+#footer .link-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#footer .partner-list,
+#footer .developer-list {
+    display: flex;
+}
+
+#footer .partner-box,
+#footer .developer-box {
+    display: flex;
+    gap: 9px;
+    overflow: hidden;
+    line-height: 20px;
+}
+
+#footer .partner-box .title,
+#footer .developer-box .title {
+    width: 87px;
+    font-weight: 700;
+}
+
+#footer .partner-list,
+#footer .developer-list {
+    display: flex;
+    align-items: center;
+}
+
+#footer .link-wrap .partner-item,
+#footer .link-wrap .developer-item {
+    display: flex;
+    align-items: center;
+}
+
+#footer .partner-item+.partner-item::before,
+#footer .developer-item+.developer-item::before {
+    content: "";
+    width: 1px;
+    height: 12px;
+    background-color: #d3d5d7;
+    margin: 0 10px;
+}
+
+#footer .site-wrap .site-list {
+    display: flex;
+    gap: 30px;
+}
+
+#footer .site-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+#footer .site-box {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding-top: 5px;
+}
+
+#footer .site-box .title {
+    font-weight: 700;
+}
+
+#footer .site-item img {
+    width: 48px;
+    height: 48px;
+}
+
+#footer .corp-area {
+    margin: 0 auto;
+    padding-top: 20px;
+    line-height: 20px;
+    text-align: center;
+}
+
+#footer .corp-area .corp-list {
+    display: flex;
+}
+
+#footer .corp-item {
+    display: flex;
+    align-items: center;
+}
+
+#footer .corp-item+.corp-item::before {
+    content: "";
+    width: 1px;
+    height: 12px;
+    background-color: #d3d5d7;
+    margin: 0 10px;
+}
+
+#footer .corp-item strong {
+    font-weight: 700;
+}
+
+#footer .link-more:hover,
+#footer .directory-area a:hover,
+#footer .corp-area a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* #floating-btn */
+
+#floating-btn {
+    display: flex;
+    gap: 12px;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 50;
+}
+
+#floating-btn button {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    position: relative;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #dadcdf, 0 4px 8px 0 rgba(0, 0, 0, .15);
+}
+
+#floating-btn button:hover {
+    box-shadow: 0 0 0 1px #dadcdf, 0 4px 8px 0 rgba(0, 0, 0, .3);
+    background-color: #f7f7f8;
+}
+
+#floating-btn .btn-top,
+#floating-btn .btn-setting {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#floating-btn .btn-top::before {
+    background-position: -267px -334px;
+    width: 16px;
+    height: 16px;
+}
+
+#floating-btn .btn-top:hover::before {
+    background-position: -250px -334px;
+}
+
+#floating-btn .btn-setting:hover::before {
+    background-position: -165px -334px;
+}
+
+#floating-btn .btn-setting::before {
+    background-position: -165px -334px;
+    width: 16px;
+    height: 16px;
+}

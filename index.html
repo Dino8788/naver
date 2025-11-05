@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>네이버</title>
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./assets/images/favicon/favicon.ico" type="image/x-icon">
+
+    <!-- css -->
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <!-- Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- js -->
+    <script src="./assets/js/main.js" defer></script>
+</head>
+
+<body>
+
+    <div id="wrap">
+        <header id="header">
+            <!-- util -->
+            <div class="group-util">
+                <div class="util-area left">
+                    <a href="#" class="btn-menu" role="button">
+                        <span class="blind">바로가기</span>
+                    </a>
+                    <a href="" class="link-pay">
+                        <span class="blind">네이버페이</span>
+                    </a>
+                </div>
+                <div class="util-area right">
+                    <a href="" class="btn-talk" role="button">
+                        <span class="blind">네이버톡</span>
+                    </a>
+                    <a href="" class="btn-alarm" role="button">
+                        <span class="blind">알림</span>
+                    </a>
+                    <a href="#" class="link-shop">
+                        <span class="blind">장바구니</span>
+                    </a>
+                </div>
+            </div>
+            <div class="group-logo">
+                <div class="logo-area">
+                    <h1>
+                        <a href="" class="link-logo">
+                            <span class="blind">네이버로고</span>
+                            <svg viewBox="0 0 24 24" fill="#03c75a" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.273 12.845 7.376 0H0v24h7.727V11.155L16.624 24H24V0h-7.727v12.845z"></path>
+                            </svg>
+                        </a>
+                    </h1>
+                </div>
+                <div class="search-area">
+                    <form action="" class="form-search">
+                        <fieldset class="search-inner">
+                            <legend class="blind">검색</legend>
+                            <input type="text" class="input-text" placeholder="검색어를 입력해 주세요">
+                            <button class="btn-keyboard">
+                                <span class="blind">가상 키보드</span>
+                            </button>
+                            <button class="btn-auto">
+                                <span class="blind">자동완성 끄기/켜기</span>
+                            </button>
+                            <button class="btn-submit">
+                                <span class="blind">검색(전송)</span>
+                                <svg id="search-btn" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg"
+                                    style="fill: #03c75a">
+                                    <path
+                                        d="M22.13.5c11.378 0 20.632 9.256 20.632 20.63 0 4.699-1.566 9.155-4.439 12.782l10.164 10.165a2.41 2.41 0 0 1-1.706 4.115 2.412 2.412 0 0 1-1.706-.705L33.31 35.719a2.41 2.41 0 0 1 0-3.41 15.71 15.71 0 0 0 4.628-11.178c0-8.718-7.09-15.808-15.807-15.808-8.718 0-15.808 7.09-15.808 15.808 0 7.15 4.817 13.43 11.714 15.273a2.41 2.41 0 0 1 1.705 2.954 2.41 2.41 0 0 1-2.95 1.705C7.788 38.658 1.5 30.46 1.5 21.131 1.5 9.756 10.756.5 22.13.5zm4.716 34.746a3.483 3.483 0 1 1 0 6.966 3.483 3.483 0 0 1 0-6.966z">
+                                    </path>
+                                </svg>
+                            </button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+            <nav class="group-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon mail"></span>
+                            <span class="txt">메일</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon cafe"></span>
+                            <span class="txt">카페</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon blog"></span>
+                            <span class="txt">블로그</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon store"></span>
+                            <span class="txt">스토어</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon news"></span>
+                            <span class="txt">뉴스</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon stock"></span>
+                            <span class="txt">증권</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon house"></span>
+                            <span class="txt">부동산</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon map"></span>
+                            <span class="txt">지도</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon webtoon"></span>
+                            <span class="txt">웹툰</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="" class="link-nav">
+                            <span class="icon">
+                                <img src="./assets/images/header/icon_chijijic.png" alt="치지직 아이콘">
+                            </span>
+                            <span class="txt">치지직</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="link-nav" role="button">
+                            <span class="icon more"></span>
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <!-- 이벤트 전용 -->
+            <div class="group-event" style="display: none;">
+                <div class="event-area">
+                    <a href="#" class="link-logo">
+                        <img src="./assets/images/header/naver_logo.gif" alt="특별 로고">
+                    </a>
+                </div>
+            </div>
+
+        </header>
+        <main id="main">
+            <div class="main-left">
+                <!-- ad-banner 광고 -->
+                <aside class="ad-banner frame">
+                    <h2 class="blind">광고 배너</h2>
+                    <a href="" class="link-ad">
+                        <img src="./assets/images/main/ad-banner/ad-banner01.jpg" alt="">
+                        <span class="ad-icon">
+                            <img src="./assets/images/icon/icon_ad_round.svg" alt="ad 아이콘">
+                        </span>
+                    </a>
+                </aside>
+
+                <!-- sc-media -->
+                <section class="sc-media frame">
+                    <h2 class="blind">미디어</h2>
+
+                    <!-- 탭 메뉴 -->
+                    <div class="group-tab">
+                        <ul class="tab-list">
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">뉴스스탠드</a>
+                            </li>
+                            <li class="tab-item dot">
+                                <a href="#" class="link-tab" role="button">언론사편집</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">엔터</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">
+                                    스포츠
+                                    <span class="icon">LIVE</span>
+                                </a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">경제</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">쇼핑투데이</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 전체언론사 -->
+                    <div class="group-media">
+                        <div class="media-area">
+                            <a href="" class="link-media">
+                                <strong class="title">전체언론사</strong>
+                            </a>
+                        </div>
+                        <div class="desc-area">
+                            <span class="media-name">서울신문</span>
+                            <span class="breaking">속보</span>
+                            <a href="" class="link-desc">
+                                <p class="desc">‘흑백요리사2’ 방송 앞둔 백종원, 경찰 출석…피의자 신분 조사</p>
+                            </a>
+                        </div>
+                        <div class="news-area">
+                            <a href="" class="link-news">뉴스스탠드</a>
+                            <a href="" class="link-home"><strong>뉴스홈</strong></a>
+                        </div>
+                    </div>
+
+                    <!-- 언론사 리스트 -->
+                    <div class="group-press">
+
+                        <ul class="press-list">
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_01.png" alt="서울경제"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_02.png" alt="프레시안"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_03.png" alt="디지털타임스"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_04.png" alt="한겨례"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_05.png" alt="아시아투데이"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_06.png" alt="KBS NEWS"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_07.png" alt="머니투데이"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_08.png" alt="KBS WORLD"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_09.png" alt="미디어오늘"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_10.png" alt="CHOSUN BIZ"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_11.png" alt="일간스포츠"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_12.png" alt="노컷뉴스"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_13.png" alt="스포츠조선"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_14.png" alt="아이뉴스"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_15.png" alt="오마이뉴스"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_16.png" alt="에너지경제"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_17.png" alt="여성신문"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_18.png" alt="농민신문"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_19.png" alt="한경비즈니즈"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_20.png" alt="맥스무비"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_21.png" alt="HUFFPOST"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_22.png" alt="OBS"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_23.png" alt="people.cn"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="press-item">
+                                <a href=""><img src="./assets/images/main/sc-media/media_24.png" alt="연합뉴스"></a>
+                                <div class="press-overlay">
+                                    <div class="press-content">
+                                        <a href="" class="link-sub">구독</a>
+                                        <a href="" class="link-article">기사보기</a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+
+
+                        <!-- 수평 수직 선 -->
+                        <i class="vt-line vt1"></i>
+                        <i class="vt-line vt2"></i>
+                        <i class="vt-line vt3"></i>
+                        <i class="vt-line vt4"></i>
+                        <i class="vt-line vt5"></i>
+
+                        <i class="hr-line hr1"></i>
+                        <i class="hr-line hr2"></i>
+                        <i class="hr-line hr3"></i>
+
+                    </div>
+
+                    <!-- 컨트롤 영역 -->
+                    <div class="group-control">
+                        <div class="control-area">
+                            <button class="btn prev" aria-label="이전슬라이드"></button>
+                            <div class="control-wrap">
+                                <span class="point">언론사</span> 더보기
+                                <span class="curr">11<span class="blind">페이지</span></span>
+                                <span class="total"><span class="blind">전체</span>/21</span>
+                            </div>
+                            <button class="btn next" aria-label="다음슬라이드"></button>
+                        </div>
+                        <div class="view-area">
+                            <button class="btn-list">
+                                <span class="blind">리스트형</span>
+                            </button>
+                            <button class="btn-thumb">
+                                <span class="blind">썸네일형</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- sc-shop -->
+                <section class="sc-shop frame">
+                    <h2 class="blind">쇼핑</h2>
+
+                    <!-- 탭 메뉴 -->
+                    <div class="group-tab">
+                        <div class="tab-area">
+                            <ul class="tab-list">
+                                <li class="tab-item">
+                                    <a href="#" class="link-tab" role="button">쇼핑</a>
+                                </li>
+                                <li class="tab-item">
+                                    <a href="#" class="link-tab" role="button">맨즈</a>
+                                </li>
+                                <li class="tab-item">
+                                    <a href="#" class="link-tab" role="button">추천핫딜</a>
+                                </li>
+                                <li class="tab-item">
+                                    <a href="#" class="link-tab" role="button">쇼핑라이브</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="pagination-area">
+                            <div class="pagination-wrap">
+                                <span class="curr">11<span class="blind">페이지</span></span>
+                                <span class="total"><span class="blind">전체</span>/21</span>
+                            </div>
+                            <div class="btn-wrap">
+                                <button class="btn prev"></button>
+                                <button class="btn next"></button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="group-shop">
+                        <div class="col-left">
+                            <div class="brand-area">
+                                <div>
+                                    <a href="" class="link-brand">쿠팡</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand">G마켓</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand">옥션</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand"><strong>올리브영</strong></a>
+                                </div>
+                                <div>
+                                    <a href="" class="link-brand">11번가</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand"><strong>SSG닷컴</strong></a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand">GS SHOP</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand">하프클럽</a>
+                                </div>
+                                <div>
+                                    <a href="" class="link-brand">CJ온스타일</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand">패션플러스</a>
+                                    <span class="dot"></span>
+                                    <a href="" class="link-brand"><strong>이마트몰</strong></a>
+                                </div>
+                            </div>
+                            <div class="mypage-area">
+                                <ul class="mypage-list">
+                                    <li class="mypage-item">
+                                        <a href="" class="link-myshop">
+                                            <div class="img-wrap"></div>
+                                            <span>마이쇼핑</span>
+                                        </a>
+                                    </li>
+                                    <li class="mypage-item">
+                                        <a href="" class="link-review">
+                                            <div class="img-wrap"></div>
+                                            <span>리뷰적립</span>
+                                        </a>
+                                    </li>
+                                    <li class="mypage-item">
+                                        <a href="" class="link-point">
+                                            <div class="img-wrap"></div>
+                                            <span>주문</span>
+                                        </a>
+                                    </li>
+                                    <li class="mypage-item">
+                                        <a href="" class="link-cart">
+                                            <div class="img-wrap"></div>
+                                            <span>장바구니</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="ad-area">
+                                <a href="" class="link-ad">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-shop/ad-banner01.jpg" alt="">
+                                    </div>
+                                    <div class="desc-wrap">
+                                        <p class="desc">15분 사용으로 달라지는 다리 라인</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-right">
+                            <div class="shopping-area">
+                                <ul class="shopping-list">
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_01.jpg" alt="쇼핑01">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    깔끔한 솔리드니트<br>
+                                                    STCO에서 2만원대~
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_02.jpg" alt="쇼핑02">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    강렬한 복부 자극!<br>
+                                                    100단계 운동 강도
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_03.jpg" alt="쇼핑03">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    변기에 넣으면<br>
+                                                    1년동안 청소안해
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_04.jpg" alt="쇼핑04">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    퀄리티 굿 빈폴특가<br>
+                                                    매년 꺼내입게돼~
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_05.jpg" alt="쇼핑05">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    지금부터 가을까지<br>
+                                                    OLZEN 후드점퍼
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_06.jpg" alt="쇼핑06">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    편한 가을슈즈<br>
+                                                    특가전 53%할인
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_07.jpg" alt="쇼핑07">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    가벼운데 핏은 탄탄!<br>
+                                                    젝시믹스MEN슬랙스
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="shopping-item">
+                                        <a href="" class="link-shopping">
+                                            <div class="thumb-wrap">
+                                                <img src="./assets/images/main/sc-shop/shop_08.jpg" alt="쇼핑08">
+                                            </div>
+                                            <div class="desc-wrap">
+                                                <p class="desc">
+                                                    방탄유리보다 강력<br>
+                                                    99,000원 캐리어
+                                                </p>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="group-promo">
+                        <div class="promo-area">
+                            <strong class="title">오늘의 혜택</strong>
+                            <a href="" class="link-promo">
+                                <img src="./assets/images/main/sc-shop/brand_logo.png" alt="halfclub 로고">
+                                <p class="desc">가을에는 감도 있는 스트릿의 정석,<strong> 비바스튜디오 </strong>OPEN SALE</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="group-control">
+                        <div class="control-area">
+                            <button class="btn prev" aria-label="이전슬라이드"></button>
+                            <div class="control-wrap">
+                                <span class="point">맨즈아이템</span> 더보기
+                                <span class="curr">1<span class="blind">페이지</span></span>
+                                <span class="total"><span class="blind">전체</span>/7</span>
+                            </div>
+                            <button class="btn next" aria-label="다음슬라이드"></button>
+                        </div>
+                        <button class="ad-text">AD</button>
+                    </div>
+
+                </section>
+
+                <!-- sc-subscribe -->
+                <section class="sc-subscribe frame">
+                    <h2 class="blind">구독</h2>
+                    <!-- 탭 메뉴 -->
+                    <div class="group-tab">
+                        <ul class="tab-list">
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">추천</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">카테크</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">웹툰</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">패션뷰티</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">책방</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">지식</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">건강</a>
+                            </li>
+                            <li class="tab-item">
+                                <a href="#" class="link-tab" role="button">게임</a>
+                            </li>
+                        </ul>
+                        <a href="" class="link-home">구독홈</a>
+                    </div>
+                    <div class="group-subscribe">
+                        <ul class="subscribe-list">
+                            <!-- list 01 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_01.jpg" alt="썸네일01">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">위례네일추천 예쁜 젤네일아트 디자인이 가득 로드샵 문정네일</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_01.jpg"
+                                                alt="프로필01">
+                                        </div>
+                                        <span class="profile-name">봉봉님</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 02 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_02.jpg" alt="썸네일02">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">손상된 머리카락 해결 방법</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_02.png"
+                                                alt="프로필02">
+                                        </div>
+                                        <span class="profile-name">홈스토리</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 03 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_03.jpg" alt="썸네일03">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">처서매직 없는 28도 29도 옷차림 데일리룩 rrace, 무드에디션, 유니클로, 벗튼, 망고매니플리즈</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_03.jpg"
+                                                alt="프로필03">
+                                        </div>
+                                        <span class="profile-name">짜몽몽</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 04 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_04.jpg" alt="썸네일04">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">곧 50인데 여전히 30대 같은 여배우 에르메스 명품백 정보</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_04.png"
+                                                alt="프로필04">
+                                        </div>
+                                        <span class="profile-name">해빈</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 05 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_05.jpg" alt="썸네일05">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">헉… 내 얼굴에 벌레가 기어다닌다고요? 🪳 모공 속 피지를 먹고 몰래 사는 모낭충 밤마다 얼굴 위를 기어다니며
+                                            짝짓기까지 한다는 거… 알고 계셨어요? 피지 많고 예민한 피부일수록 더 활발해요 여드름이 잘 안 가라앉고 모공이 점점 넓어지는 이유도
+                                            바로 이거 그래서 저는 샵에서 쓰는 벌레잡는 액체괴물 모델링팩을 집에서도 일주일에 한 번 꼭 써요 ✔ 세균 </p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_05.jpg"
+                                                alt="프로필05">
+                                        </div>
+                                        <span class="profile-name">이은희 원장</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 06 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_06.jpg" alt="썸네일06">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">흰머리를 단순히 가리는 시대는 지났습니다. 이제는 자연스럽게, 세련되게 표현하는 ✨ 고잉그레이 컬러 ✨ 이번
+                                            고객님은 새치가 섞여 있었지만, 에어터치 발레아쥬 기법으로 자연스럽게 블렌딩하고 천연 OC 물로 손상을 최소화했어요. 👉 고객님 실제
+                                            후기 “예약하고 1달 기다린 보람이 있었어요! 20년은 젊어진 것 같고, 주변에서 예쁘단 칭찬을 많이 들었어요♡</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_06.jpg"
+                                                alt="프로필06">
+                                        </div>
+                                        <span class="profile-name">k원장</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 07 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_07.jpg" alt="썸네일07">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">가을 멋쟁이 필수템 '자켓' 코디 모음</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_07.png"
+                                                alt="프로필07">
+                                        </div>
+                                        <span class="profile-name">발견천재 하늘</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 08 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_08.jpg" alt="썸네일08">
+                                        <span class="ad-icon"></span>
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">2026학년도 신입생 수시1차 모집</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <span class="profile-name">정화예술대학교</span>
+                                    </div>
+
+                                </a>
+                            </li>
+                            <!-- list 09 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_09.jpg" alt="썸네일09">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">한정판 올영세일 추천템 클리오 X 국가유산청 콜라보 아이팔레트</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_09.png"
+                                                alt="프로필09">
+                                        </div>
+                                        <span class="profile-name">우아진</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 10 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_10.jpg" alt="썸네일10">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">하트시그널 김지영 패션 분석 미니멀한 블랙&그레이 데일리룩</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_10.png"
+                                                alt="프로필10">
+                                        </div>
+                                        <span class="profile-name">스타일노하우</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 11 -->
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_11.jpg" alt="썸네일11">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">가볍게 입어도 제대로 차려입은듯한 고급스러운 3피스세트 마른77까지 추천드려요 #에끌라주 #잠옷맛집 #잠옷쇼핑몰
+                                        </p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_11.jpg"
+                                                alt="프로필11">
+                                        </div>
+                                        <span class="profile-name">에끌라주</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <!-- list 12 -->
+
+                            <li class="subscribe-item">
+                                <a href="" class="link-subscribe">
+                                    <div class="thumb-area">
+                                        <img src="./assets/images/main/sc-subscribe/thumb/thumb_12.jpg" alt="썸네일12">
+                                    </div>
+                                    <div class="desc-area">
+                                        <p class="desc">이예쁜 눈에 머선일이고? #비립종#에스테틱아우라#원주피부관리 #원주윤곽관리#파메스테틱</p>
+                                    </div>
+                                    <div class="profile-area">
+                                        <div class="profile-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/profile_12.png"
+                                                alt="프로필12">
+                                        </div>
+                                        <span class="profile-name">피부구원 혜림원장</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="group-fund">
+                        <div class="title-area">
+                            <strong class="title">마음까지 채우는 클릭</strong>
+                            <a href="" class="link-more">해피빈 전체보기</a>
+                        </div>
+                        <div class="fund-area">
+                            <ul class="fund-list">
+                                <li class="fund-item">
+                                    <a href="" class="link-fund">
+                                        <div class="thumb-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/fund_01.jpg"
+                                                alt="썸네일01">
+                                        </div>
+                                        <div class="desc-wrap">
+                                            <p class="desc">지금 딱 먹기 좋은 보양식, 추어탕&장어탕</p>
+                                        </div>
+                                        <div class="profile-wrap">
+                                            <span class="profile-name">남원미꾸리추어탕</span>
+                                            <div class="fund-box">
+                                                <span class="fund-percent">3,707%</span>달성
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="fund-item">
+                                    <a href="" class="link-fund">
+                                        <div class="thumb-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/fund_02.jpg"
+                                                alt="썸네일02">
+                                        </div>
+                                        <div class="desc-wrap">
+                                            <p class="desc">고소함 가득! 무안 고구마 바스크 케이크</p>
+                                        </div>
+                                        <div class="profile-wrap">
+                                            <span class="profile-name">아몬드테이블</span>
+                                            <div class="fund-box">
+                                                <span class="fund-percent">378%</span>달성
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="fund-item">
+                                    <a href="" class="link-fund">
+                                        <div class="thumb-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/fund_03.jpg"
+                                                alt="썸네일03">
+                                        </div>
+                                        <div class="desc-wrap">
+                                            <p class="desc">가마솥에 끓인 담백 깔끔 장작불 한우곰탕</p>
+                                        </div>
+                                        <div class="profile-wrap">
+                                            <span class="profile-name">연호전통식품</span>
+                                            <div class="fund-box">
+                                                <span class="fund-percent">339%</span>달성
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="fund-item">
+                                    <a href="" class="link-fund">
+                                        <div class="thumb-wrap">
+                                            <img src="./assets/images/main/sc-subscribe/profile/fund_04.jpg"
+                                                alt="썸네일04">
+                                        </div>
+                                        <div class="desc-wrap">
+                                            <p class="desc">'부적 샤쉐'로 향기로운 응원을 전해요</p>
+                                        </div>
+                                        <div class="profile-wrap">
+                                            <span class="profile-name">행복나무에듀</span>
+                                            <div class="fund-box">
+                                                <span class="fund-percent">50%</span>달성
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="plus-area">
+                            <button class="btn-more">
+                                펼쳐보기
+                                <span class="icon-plus"></span>
+                            </button>
+                        </div>
+                    </div>
+
+                </section>
+            </div>
+            <div class="main-right">
+                <!-- sc-login -->
+                <section class="sc-login frame ">
+                    <h2 class="blind">로그인</h2>
+                    <div class="desc-area">
+                        <p class="desc">네이버를 더 안전하고 편리하게 이용하세요</p>
+                    </div>
+                    <div class="btn-area">
+                        <a href="" class="link-login">
+                            <span class="blind">NAVER</span>
+                            로그인
+                        </a>
+                    </div>
+                    <div class="login-area">
+                        <a href="" class="link-id">아이디 찾기</a>
+                        <a href="" class="link-password">비밀번호 찾기</a>
+                        <a href="" class="link-join">회원가입</a>
+                    </div>
+
+                </section>
+                <aside class="ad-banner frame">
+                    <h2 class="blind">광고배너</h2>
+                    <a href="" class="link-ad">
+                        <img src="./assets/images/main/ad-banner/ad-banner02.jpg" alt="배너 02">
+                        <span class="ad-icon"></span>
+                    </a>
+                </aside>
+                <aside class="ad-banner frame">
+                    <h2 class="blind">광고배너</h2>
+                    <a href="" class="link-ad">
+                        <img src="./assets/images/main/ad-banner/ad-banner03.jpg" alt="배너 03">
+                    </a>
+                </aside>
+
+
+                <!-- sc-trend -->
+                <section class="sc-trend frame">
+                    <div class="title-area">
+                        <h2 class="headline">
+                            많이<br>
+                            찾는 쇼핑<br>
+                            아이템은?
+                        </h2>
+                    </div>
+                    <div class="trend-area">
+                        <ul class="trend-list">
+                            <li class="trend-item">
+                                <a href="" class="link-trend">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-recommend/shop_01.jpg" alt="썸네일 01">
+                                    </div>
+                                    <div class="desc-wrap">
+                                        <p class="desc">[2+1] 동국제약 마이핏V 콜린 이노시톨 4000 30포 3박스 비타민B 미오 엽산 배합</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="trend-item">
+                                <a href="" class="link-trend">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-recommend/shop_02.png" alt="썸네일 02">
+                                    </div>
+                                    <div class="desc-wrap">
+                                        <p class="desc">네이버 1위 리뷰수 7만건 효소원N 임산부효소</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="trend-item">
+                                <a href="" class="link-trend">
+                                    <div class="thumb-wrap">
+                                        <img src="./assets/images/main/sc-recommend/shop_03.png" alt="썸네일 03">
+                                    </div>
+                                    <div class="desc-wrap">
+                                        <p class="desc">[2+1] 동국제약 마이핏V 콜린 이노시톨 4000 30포 3박스 비타민B 미오 엽산 배합</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="button-wrap">
+                            <button class="btn prev"></button>
+                            <button class="btn next"></button>
+                        </div>
+                    </div>
+                    <a href="" class="link-icon">AD</a>
+                </section>
+
+
+                <!-- sc-weather -->
+                <section class="sc-weather frame">
+                    <div class="group-title">
+                        <h2 class="headline">
+                            <a href="" class="link-title">날씨</a>
+                        </h2>
+                        <a href="" class="link-compare">예보비교</a>
+                        <span class="location">서울시 압구정동</span>
+                    </div>
+                    <div class="group-weather">
+                        <div class="weather-area">
+                            <div class="weather-wrap">
+                                <a href="" class="link-weather">
+                                    <div class="weather-box">
+                                        <div class="weather-condition">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <div class="temp-condition">
+                                            <em>22.5°</em>
+                                            <span class="condition">맑음</span>
+                                        </div>
+                                    </div>
+                                    <div class="temp-box">
+                                        <span class="low-temp">20°</span>
+                                        <span class="high-temp">32°</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="dust-wrap">
+                                <a href="" class="link-dust">
+                                    <div class="dust-condition">
+                                        <div class="dust-box">
+                                            <span>미세</span>
+                                            <strong class="condition good">좋음</strong>
+                                        </div>
+                                        <div class="dust-box">
+                                            <span>초미세</span>
+                                            <strong class="condition normal">보통</strong>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="graph-area">
+                            <a href="" class="link-graph">
+                                <ul class="graph-list">
+                                    <li class="graph-item">
+                                        <span class="temp">20°</span>
+                                        <div class="img-wrap weather_01">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <span class="time">
+                                            <strong class="curr">2시</strong></span>
+                                    </li>
+                                    <li class="graph-item">
+                                        <span class="temp">20°</span>
+                                        <div class="img-wrap weather_02">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <span class="time">4</span>
+                                    </li>
+                                    <li class="graph-item">
+                                        <span class="temp">20°</span>
+                                        <div class="img-wrap weather_03">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <span class="time">6</span>
+                                    </li>
+                                    <li class="graph-item">
+                                        <span class="temp">21°</span>
+                                        <div class="img-wrap weather_04">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <span class="time">8</span>
+                                    </li>
+                                    <li class="graph-item">
+                                        <span class="temp">25°</span>
+                                        <div class="img-wrap weather_05">
+                                            <span class="blind">맑음</span>
+                                        </div>
+                                        <span class="time">10</span>
+                                    </li>
+                                </ul>
+                                <img src="./assets/images/main/sc-weather/weather-graph.png" alt="그래프"
+                                    class="graph-line">
+                            </a>
+                        </div>
+
+                    </div>
+                </section>
+                <!-- sc-stock -->
+                <section class="sc-stock frame">
+                    <h2 class="blind">주식현황</h2>
+                    <div class="title-area">
+                        <div class="title-wrap">
+                            <strong class="title">증시</strong>
+                        </div>
+                        <div class="time-wrap">
+                            <time datetime="2025.09.10. 12:37">09.10. 12:37</time>
+                            <button class="btn-refresh">
+                                <span class="blind">새로고침</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="stock-area">
+                        <div class="graph-wrap">
+                            <!-- slide -->
+                            <div class="swiper graph-slide">
+                                <div class="swiper-wrapper">
+
+                                    <!-- slide_01 -->
+                                    <div class="swiper-slide">
+                                        <span class="stock-name overflow">환율 USD</span>
+                                        <strong class="stock-price overflow">1,387.60</strong>
+                                        <div class="change-box down">
+                                            <span class="change-updown down">2.40</span>
+                                            <span class="change-percent">+0.17%</span>
+                                        </div>
+                                        <div class="graph-box">
+                                            <img src="./assets/images/main/sc-stock/graph_01.png" alt="환율 USD 그래프">
+                                        </div>
+                                        <div class="desc-box">
+                                            <p class="desc">3개월 차트</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- slide_02 -->
+                                    <div class="swiper-slide">
+                                        <span class="stock-name overflow">코스피</span>
+                                        <strong class="stock-price overflow">3,310.96</strong>
+                                        <div class="change-box up">
+                                            <span class="change-updown up">50.91</span>
+                                            <span class="change-percent">+1.56%</span>
+                                        </div>
+                                        <div class="graph-box">
+                                            <img src="./assets/images/main/sc-stock/graph_02.png" alt="코스피 그래프">
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="change-wrap">
+                            <ul class="change-list">
+                                <li class="change-item">
+                                    <a href="" class="link-change">
+                                        <span class="stock-name">삼성전자</span>
+                                        <div class="price-box">
+                                            <span class="stock-rate up">1.40%</span>
+                                            <span class="stock-price">72,500</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="change-item">
+                                    <a href="" class="link-change">
+                                        <span class="stock-name">SK하이닉스</span>
+                                        <div class="price-box">
+                                            <span class="stock-rate up">4.95%</span>
+                                            <span class="stock-price">302,250</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="change-item">
+                                    <a href="" class="link-change">
+                                        <span class="stock-name">HJ중공업</span>
+                                        <div class="price-box">
+                                            <span class="stock-rate up">21.47%</span>
+                                            <span class="stock-price">33,100</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="change-item">
+                                    <a href="" class="link-change arrow">
+                                        <p class="desc">인기종목 더보기</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <!-- sc-ad -->
+                <section class="sc-ad frame">
+                    <h2 class="blind">브랜드 제품소개</h2>
+                    <a href="" class="link-ad">
+                        <div class="title-area">
+                            <strong class="title">소이조이 버라이어티팩 출시!</strong>
+                        </div>
+                        <div class="product-area">
+                            <div class="thumb-wrap">
+                                <img src="./assets/images/main/sc-ad/thumb_01.jpg" width="195" height="130"
+                                    alt="소이조이 신제품">
+                            </div>
+                            <div class="desc-wrap">
+                                <p class="desc">그동안 궁금했던 모든 맛, 이제 한 번에 맛볼 기회</p>
+                            </div>
+                        </div>
+                        <div class="brand-area">
+                            <div class="brand-wrap">
+                                <div class="thumb-box">
+                                    <img src="./assets/images/main/sc-ad/icon_brand.jpg" alt="소이조이 브랜드 로고">
+                                </div>
+                                <span>소이조이</span>
+                            </div>
+                            <span class="txt-more">
+                                더 알아보기
+                                <svg class="icon-arrow" width="6" height="11" viewBox="0 0 6 11" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path opacity="0.5" d="M0.75 1.25L4.75 5.75L0.75 10.25" stroke="currentColor"
+                                        stroke-linecap="round">
+                                    </path>
+                                </svg>
+                            </span>
+                        </div>
+                        <span class="ad-icon">
+                            <img src="./assets/images/icon/icon_ad_round.svg" alt="ad 아이콘">
+                        </span>
+                    </a>
+                </section>
+                <!-- sc-widget -->
+                <section class="sc-widget frame">
+                    <h2 class="headline">위젯보드</h2>
+                    <div class="group-calendar">
+                        <div class="calendar-area">
+                            <div class="date-wrap">
+                                <strong class="title">캘린더</strong>
+                                <div class="date-box">
+                                    <time datetime="2025.09-10" class="date">9.10</time>
+                                    <span class="day">수</span>
+                                </div>
+                                <a href="" class="link-login">로그인하기</a>
+                            </div>
+                            <div class="calendar-wrap">
+                                <a href="" class="link-calendar">
+                                    <ul class="calendar-list">
+                                        <li class="calendar-item date holiday">일</li>
+                                        <li class="calendar-item date">월</li>
+                                        <li class="calendar-item date">화</li>
+                                        <li class="calendar-item date">수</li>
+                                        <li class="calendar-item date">목</li>
+                                        <li class="calendar-item date">금</li>
+                                        <li class="calendar-item date">토</li>
+                                        <li class="calendar-item holiday past">31</li>
+                                        <li class="calendar-item">1</li>
+                                        <li class="calendar-item">2</li>
+                                        <li class="calendar-item">3</li>
+                                        <li class="calendar-item">4</li>
+                                        <li class="calendar-item">5</li>
+                                        <li class="calendar-item">6</li>
+                                        <li class="calendar-item holiday">7</li>
+                                        <li class="calendar-item">8</li>
+                                        <li class="calendar-item">9</li>
+                                        <li class="calendar-item curr"></li>
+                                        <li class="calendar-item">11</li>
+                                        <li class="calendar-item">12</li>
+                                        <li class="calendar-item">13</li>
+                                        <li class="calendar-item holiday">14</li>
+                                        <li class="calendar-item">15</li>
+                                        <li class="calendar-item">16</li>
+                                        <li class="calendar-item">17</li>
+                                        <li class="calendar-item">18</li>
+                                        <li class="calendar-item">19</li>
+                                        <li class="calendar-item">20</li>
+                                        <li class="calendar-item holiday">21</li>
+                                        <li class="calendar-item">22</li>
+                                        <li class="calendar-item">23</li>
+                                        <li class="calendar-item">24</li>
+                                        <li class="calendar-item">25</li>
+                                        <li class="calendar-item">26</li>
+                                        <li class="calendar-item">27</li>
+                                        <li class="calendar-item holiday">28</li>
+                                        <li class="calendar-item">29</li>
+                                        <li class="calendar-item">30</li>
+                                        <li class="calendar-item next">1</li>
+                                        <li class="calendar-item next">2</li>
+                                        <li class="calendar-item next">3</li>
+                                        <li class="calendar-item next">4</li>
+
+                                    </ul>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="vibe-area">
+                            <div class="title-wrap">
+                                <p class="desc">가을이왔네요🍁</p>
+                                <button class="btn-recommend">다른추천보기</button>
+                            </div>
+                            <div class="vibe-wrap">
+                                <ul class="vibe-list">
+                                    <li class="vibe-item">
+                                        <a href="" class="link-vibe">
+                                            <div class="thumb-box">
+                                                <img src="./assets/images/main/sc-widget/widget_01.png"
+                                                    alt="가을 사찰의 풍경소리">
+                                                <p class="desc">가을 사찰의 풍경소리</p>
+                                                <button class="btn-play">
+                                                    <span class="blind">재생</span>
+                                                </button>
+                                            </div>
+
+                                        </a>
+                                    </li>
+                                    <li class="vibe-item">
+                                        <a href="" class="link-vibe">
+                                            <div class="thumb-box">
+                                                <img src="./assets/images/main/sc-widget/widget_02.png"
+                                                    alt="드넓은 메밀밭에서 담은 소리">
+                                            </div>
+                                            <p class="desc">드넓은 메밀밭에서 담은 소리</p>
+                                            <button class="btn-play">
+                                                <span class="blind">재생</span>
+                                            </button>
+                                        </a>
+                                    </li>
+                                    <li class="vibe-item">
+                                        <a href="" class="link-vibe overlap">
+                                            <div class="thumb-box">
+                                                <img src="./assets/images/main/sc-widget/widget_03.png"
+                                                    alt="평화로운 저녁의 풀벌레 소리">
+                                            </div>
+                                            <p class="desc">평화로운 저녁의 풀벌레 소리</p>
+                                            <button class="btn-play">
+                                                <span class="blind">재생</span>
+                                            </button>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="group-mobile">
+                        <a href="" class="link-mobile">
+                            <span class="blind">네이버 로고</span>
+                            <p class="desc"><strong>모바일 네이버 메인 </strong>열기</p>
+                        </a>
+                    </div>
+                </section>
+                <!-- sc-slide -->
+                <section class="sc-slide frame">
+                    <h2 class="blind">슬라이드배너</h2>
+                    <div class="slide-area">
+                        <a href="" class="link-slide">
+                            <div class="thumb-wrap">
+                                <img src="./assets/images/main/sc-slide/icon_img.png" alt="클립 10개 보면 N pay 최대 1만원">
+                            </div>
+                            <div class="desc-wrap">
+                                <strong class="title">클립 10개 보면 N pay 최대 1만원</strong>
+                                <p class="desc">네이버앱 클립탭에서 매일 선착순 포인트!</p>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- floating-btn -->
+        <div id="floating-btn">
+            <button class="btn-top">
+                <span class="blind">맨 위로</span>
+            </button>
+            <button class="btn-setting">
+                <span class="blind">설정</span>
+            </button>
+        </div>
+
+        <!-- footer -->
+        <footer id="footer">
+            <div class="footer-content">
+                <div class="banner-area">
+                    <ul class="banner-list">
+                        <li class="banner-item">
+                            <a href="" class="link-banner">
+                                <div class="thumb-wrap">
+                                    <img src="./assets/images/footer/banner_01.png" alt="초록우산 배너">
+                                    <span class="ad-icon">
+                                        <img src="./assets/images/icon/icon_ad.svg" alt="ad 아이콘">
+                                    </span>
+                                </div>
+                                <div class="desc-wrap">
+                                    <strong class="sponsor">초록우산</strong>
+                                    <strong class="title">찬스팔찌로 선물하는 기회</strong>
+                                    <p class="desc">1만원 후원하고 <br> 의미있는 기부팔찌 받기</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="banner-item">
+                            <a href="" class="link-banner">
+                                <div class="thumb-wrap">
+                                    <img src="./assets/images/footer/banner_02.png" alt="네이버 배너">
+                                    <span class="ad-icon">
+                                        <img src="./assets/images/icon/icon_ad.svg" alt="ad 아이콘">
+                                    </span>
+                                </div>
+                                <div class="desc-wrap">
+                                    <strong class="sponsor">네이버</strong>
+                                    <strong class="title">오늘 {여기} 클립</strong>
+                                    <p class="desc">장소 클립 찍으면 <br> Npay 포인트 최대 2만원</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="banner-item">
+                            <a href="" class="link-banner">
+                                <div class="thumb-wrap">
+                                    <img src="./assets/images/footer/banner_03.png" alt="예금보험공사 배너">
+                                    <span class="ad-icon">
+                                        <img src="./assets/images/icon/icon_ad.svg" alt="ad 아이콘">
+                                    </span>
+                                </div>
+                                <div class="desc-wrap">
+                                    <strong class="sponsor">예금보험공사</strong>
+                                    <strong class="title">예금보호 1억원까지!</strong>
+                                    <p class="desc">금융회사별로 원금과 이자를 포함<br> 1인당 1억원까지</p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="notice-area">
+                    <a href="" class="link-notice">공지사항</a>
+                    <a href="" class="link-more">서비스 전체보기</a>
+                </div>
+
+                <div class="directory-area">
+                    <div class="link-wrap">
+                        <div class="partner-box">
+                            <strong class="title">Partners</strong>
+                            <ul class="partner-list">
+                                <li class="partner-item"><a href="">프로젝트 꽃</a></li>
+                                <li class="partner-item"><a href="">네이버 비즈니스</a></li>
+                                <li class="partner-item"><a href="">네이버 비즈니스 스쿨</a></li>
+                                <li class="partner-item"><a href="">네이버 광고</a></li>
+                                <li class="partner-item"><a href="">스토어 개설</a></li>
+                                <li class="partner-item"><a href="">지역업체 등록</a></li>
+                                <li class="partner-item"><a href="">엑스퍼트 등록</a></li>
+                            </ul>
+                        </div>
+                        <div class="developer-box">
+                            <strong class="title">Developers</strong>
+                            <ul class="developer-list">
+                                <li class="developer-item"><a href="">네이버 개발자 센터</a></li>
+                                <li class="developer-item"><a href="">오픈 API</a></li>
+                                <li class="developer-item"><a href="">오픈소스</a></li>
+                                <li class="developer-item"><a href="">네이버 D2</a></li>
+                                <li class="developer-item"><a href="">네이버 D2SF</a></li>
+                                <li class="developer-item"><a href="">네이버 랩스</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="site-wrap">
+                        <ul class="site-list">
+                            <li class="site-item">
+                                <div class="site-box">
+                                    <strong class="title">웨일브라우저</strong>
+                                    <a href="" class="link-site">
+                                        <p class="desc">이용안내</p>
+                                    </a>
+                                </div>
+                                <div class="img-box">
+                                    <a href="" class="link-img">
+                                        <img src="./assets/images/footer/site_01.png" alt="웨일 브라우저 아이콘">
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="site-item">
+                                <div class="site-box">
+                                    <strong class="title">네이버 브라우저</strong>
+                                    <a href="" class="link-site">
+                                        <p class="desc">이용안내</p>
+                                    </a>
+                                </div>
+                                <div class="img-box">
+                                    <a href="" class="link-img">
+                                        <img src="./assets/images/footer/site_02.png" alt="네이버 브라우저 아이콘">
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="corp-area">
+                    <ul class="corp-list">
+                        <li class="corp-item"><a href="">회사소개</a></li>
+                        <li class="corp-item"><a href="">인재채용</a></li>
+                        <li class="corp-item"><a href="">제휴제안</a></li>
+                        <li class="corp-item"><a href="">이용약관</a></li>
+                        <li class="corp-item"><a href=""><strong>개인정보처리방침</strong></a></li>
+                        <li class="corp-item"><a href="">청소년보호정책</a></li>
+                        <li class="corp-item"><a href="">네이버 정책</a></li>
+                        <li class="corp-item"><a href="">고객센터</a></li>
+                        <li class="corp-item"><a href=""><strong>ⓒ NAVER Corp.</strong></a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+</html>

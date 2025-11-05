@@ -1,0 +1,101 @@
+.blind {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip: rect(0, 0, 0, 0);
+    margin: -1px;
+}
+
+
+.frame {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px #e3e5e8, 0 1px 2px 0 rgba(0, 0, 0, .04);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.frame+.frame {
+    margin-top: 16px;
+}
+
+.ad-icon {
+    position: absolute;
+    right: 4px;
+    top: 4px;
+    z-index: 10;
+    width: 23px;
+    height: 16px;
+    background: url(../images/icon/icon_ad_round.svg) no-repeat;
+}
+
+.overflow {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 스프라이트 이미지 sprite img_01*/
+
+#header .util-area a::before,
+#header .btn-keyboard::before,
+#header .btn-auto::before,
+#header .link-nav .icon::before,
+#header .link-nav .icon::after,
+.sc-media .tab-item .icon::before,
+.sc-media .link-media::after,
+.sc-media .control-area .btn::before,
+.sc-shop .control-area .btn::before,
+.sc-subscribe .group-tab .link-home::after,
+.sc-login .link-login::before,
+#footer .notice-area .link-more::after,
+.sc-weather .link-compare::before,
+.sc-stock .title-wrap::after,
+.sc-stock .btn-refresh::after,
+.sc-stock .stock-rate.up::before,
+.sc-stock .link-change.arrow::after,
+.sc-stock .change-updown::before,
+.sc-widget .link-mobile::before,
+.sc-widget .link-mobile::after,
+.sc-widget .title-wrap::before,
+.sc-widget .btn-recommend::after,
+.sc-widget .btn-play::before,
+#floating-btn .btn-top::before,
+#floating-btn .btn-setting::before {
+    content: "";
+    position: relative;
+    display: block;
+    background-image: url(../images/sprite/sprite_01.png);
+    background-size: 468px 456px;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
+
+
+/* 스프라이트 이미지 sprite img_02*/
+
+.sc-weather .weather-condition::before,
+.sc-weather .img-wrap::before {
+    content: "";
+    display: block;
+    background-image: url(../images/sprite/sprite_02.png);
+    background-size: 641px 587px;
+    background-repeat: no-repeat;
+}
+
+
+/* 스프라이트 이미지 sprite img_03*/
+
+.sc-shop .img-wrap::before {
+    content: "";
+    display: block;
+    background-image: url(../images/sprite/sprite_03.png);
+    background-size: 216px 190px;
+    background-repeat: no-repeat;
+}
